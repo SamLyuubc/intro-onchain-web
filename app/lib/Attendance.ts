@@ -1,7 +1,7 @@
 import { Address } from "viem";
 
 export const attendanceContract =
-  "0x864cdCc0A0335e37359d04712436FB5369871631" as Address;
+  "0x44CAcbc6A578829aF31c8C53637fE3b27193c212" as Address;
 export const AttendanceAbi = [
   {
     inputs: [{ internalType: "address", name: "owner_", type: "address" }],
